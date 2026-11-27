@@ -1,10 +1,27 @@
-# Python-generated files
+# Python / tooling
 __pycache__/
-*.py[oc]
-build/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
 dist/
-wheels/
-*.egg-info
 
-# Virtual environments
-.venv
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+config/local.yaml
+
+# JARVIS data: personal or large
+data/
+models/
+recordings/
+eval/private/
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
