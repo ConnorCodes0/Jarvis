@@ -1,0 +1,9 @@
+privacy:
+  mode: hybrid
+llm:
+  provider: anthropic
+  answer_model: claude-haiku-5-5
+  timeout_s: 20
+knowledge:
+  root: null          # set yours in config/local.yaml
+data_dir: data
