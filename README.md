@@ -35,7 +35,6 @@ When an answer comes from a document or a website, JARVIS says where it came fro
 | 5 | Talk to it out loud | ⏳ Planned |
 | 6 | Make it hands-free with "Hey JARVIS" | ⏳ Planned |
 | 7 | Prove the listener can run on a Raspberry Pi | ⏳ Planned |
-| 8 | Release a demo anyone can try, with sample documents | ⏳ Planned |
 
 ## What I'm aiming for
 
