@@ -32,16 +32,17 @@ class Timer:
         *,
         turn_id: str | None = None,
         clock: Callable[[], int] = time.perf_counter_ns,
-    ) -> None: 
+    ) -> None:
         self.stage = stage
         self.sink = sink
         self.turn_id = turn_id
         self.clock = clock
         self.elapsed_ms = 0.0
-  
+        self._start = 0
+
     # begin the clock to initialise a start point
     def __enter__(self) -> Timer:
-        self.start = self.clock()
+        self._start = self.clock()
         return self
 
     # Calculate the total time elapsed in ms since __enter__ was ran and add a new sink record
@@ -52,6 +53,6 @@ class Timer:
         traceback: TracebackType | None,
     ) -> None:
         end = self.clock()
-        elapsed_ms = (end - self.start) / 1_000_000
+        elapsed_ms = (end - self._start) / 1_000_000
         self.elapsed_ms = elapsed_ms
         self.sink.record(self.stage, elapsed_ms, self.turn_id)
