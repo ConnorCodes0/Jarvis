@@ -76,7 +76,7 @@ def load_settings(
     config_dir: Path = Path("config"), env_file: Path | None = Path(".env")
 ) -> Settings:
     """Load settings from config files and env vars, with env vars taking precedence"""
-    merged: dict[str, any] = {}
+    merged: dict[str, Any] = {}
 
     for filename in ["default.yaml", "local.yaml"]:
         path = config_dir / filename
